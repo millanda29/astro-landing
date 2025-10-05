@@ -1,0 +1,184 @@
+---
+import { Star } from 'lucide-react';
+---
+
+<section id="testimonios" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-gray-800">
+  <div class="max-w-7xl mx-auto">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+        Lo que dicen nuestros usuarios
+      </h2>
+      <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+        Desarrolladores y empresas confían en AstroLanding para crear experiencias web excepcionales
+      </p>
+    </div>
+    
+    <!-- Testimonials Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Testimonial 1 -->
+      <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+        <div class="flex items-center mb-4">
+          {[...Array(5)].map((_, i) => (
+            <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+          ))}
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+          "AstroLanding me permitió crear una landing page profesional en cuestión de horas. 
+          El rendimiento es impresionante y mis clientes están encantados."
+        </p>
+        <div class="flex items-center">
+          <img 
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" 
+            alt="María González" 
+            class="w-12 h-12 rounded-full mr-4"
+          />
+          <div>
+            <h4 class="font-semibold text-gray-900 dark:text-white">María González</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Desarrolladora Frontend</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Testimonial 2 -->
+      <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+        <div class="flex items-center mb-4">
+          {[...Array(5)].map((_, i) => (
+            <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+          ))}
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+          "La velocidad de carga es increíble. Obtuvimos 100/100 en PageSpeed Insights 
+          sin esfuerzo. Definitivamente lo recomiendo."
+        </p>
+        <div class="flex items-center">
+          <img 
+            src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop&crop=face" 
+            alt="Carlos Ruiz" 
+            class="w-12 h-12 rounded-full mr-4"
+          />
+          <div>
+            <h4 class="font-semibold text-gray-900 dark:text-white">Carlos Ruiz</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">CTO, TechStartup</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Testimonial 3 -->
+      <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+        <div class="flex items-center mb-4">
+          {[...Array(5)].map((_, i) => (
+            <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+          ))}
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+          "El dark mode y la experiencia responsive son perfectos. 
+          Nuestros usuarios adoran la nueva interfaz."
+        </p>
+        <div class="flex items-center">
+          <img 
+            src="https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=50&h=50&fit=crop&crop=face" 
+            alt="Ana Martín" 
+            class="w-12 h-12 rounded-full mr-4"
+          />
+          <div>
+            <h4 class="font-semibold text-gray-900 dark:text-white">Ana Martín</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Product Manager</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Testimonial 4 -->
+      <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+        <div class="flex items-center mb-4">
+          {[...Array(5)].map((_, i) => (
+            <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+          ))}
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+          "La documentación es excelente y el código está muy bien estructurado. 
+          Pude personalizar todo según mis necesidades."
+        </p>
+        <div class="flex items-center">
+          <img 
+            src="https://images.unsplash.com/photo-1519244703995-f4e0f30006d5?w=50&h=50&fit=crop&crop=face" 
+            alt="Diego López" 
+            class="w-12 h-12 rounded-full mr-4"
+          />
+          <div>
+            <h4 class="font-semibold text-gray-900 dark:text-white">Diego López</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Full Stack Developer</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Testimonial 5 -->
+      <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+        <div class="flex items-center mb-4">
+          {[...Array(5)].map((_, i) => (
+            <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+          ))}
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+          "El SEO está perfectamente optimizado desde el primer día. 
+          Nuestro sitio aparece en los primeros resultados de Google."
+        </p>
+        <div class="flex items-center">
+          <img 
+            src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop&crop=face" 
+            alt="Laura Pérez" 
+            class="w-12 h-12 rounded-full mr-4"
+          />
+          <div>
+            <h4 class="font-semibold text-gray-900 dark:text-white">Laura Pérez</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Marketing Digital</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Testimonial 6 -->
+      <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+        <div class="flex items-center mb-4">
+          {[...Array(5)].map((_, i) => (
+            <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
+          ))}
+        </div>
+        <p class="text-gray-600 dark:text-gray-300 mb-6 italic">
+          "El deploy en Vercel fue instantáneo. En 5 minutos tenía mi landing page en producción. 
+          Impresionante experiencia developer."
+        </p>
+        <div class="flex items-center">
+          <img 
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop&crop=face" 
+            alt="Roberto Sánchez" 
+            class="w-12 h-12 rounded-full mr-4"
+          />
+          <div>
+            <h4 class="font-semibold text-gray-900 dark:text-white">Roberto Sánchez</h4>
+            <p class="text-sm text-gray-500 dark:text-gray-400">Indie Developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Bottom Stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 text-center">
+      <div>
+        <div class="text-3xl font-bold text-primary-600 dark:text-primary-400">1000+</div>
+        <div class="text-sm text-gray-600 dark:text-gray-400">Proyectos Creados</div>
+      </div>
+      <div>
+        <div class="text-3xl font-bold text-primary-600 dark:text-primary-400">98%</div>
+        <div class="text-sm text-gray-600 dark:text-gray-400">Satisfacción</div>
+      </div>
+      <div>
+        <div class="text-3xl font-bold text-primary-600 dark:text-primary-400">24/7</div>
+        <div class="text-sm text-gray-600 dark:text-gray-400">Soporte</div>
+      </div>
+      <div>
+        <div class="text-3xl font-bold text-primary-600 dark:text-primary-400">100</div>
+        <div class="text-sm text-gray-600 dark:text-gray-400">PageSpeed Score</div>
+      </div>
+    </div>
+  </div>
+</section>
