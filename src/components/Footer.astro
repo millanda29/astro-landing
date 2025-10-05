@@ -1,0 +1,222 @@
+---
+import { Github, Twitter, Linkedin, Mail, Heart } from 'lucide-react';
+---
+
+<footer class="bg-gray-900 dark:bg-black text-white py-16 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <!-- Brand Column -->
+      <div class="lg:col-span-1">
+        <div class="flex items-center mb-4">
+          <span class="text-2xl font-bold text-primary-400">AstroLanding</span>
+        </div>
+        <p class="text-gray-300 mb-6 leading-relaxed">
+          El template definitivo para crear landing pages ultra rápidas con Astro. 
+          Optimizado para rendimiento, SEO y experiencia de usuario.
+        </p>
+        <div class="flex space-x-4">
+          <a href="https://github.com" class="text-gray-400 hover:text-white transition-colors duration-200">
+            <Github className="w-5 h-5" />
+          </a>
+          <a href="https://twitter.com" class="text-gray-400 hover:text-white transition-colors duration-200">
+            <Twitter className="w-5 h-5" />
+          </a>
+          <a href="https://linkedin.com" class="text-gray-400 hover:text-white transition-colors duration-200">
+            <Linkedin className="w-5 h-5" />
+          </a>
+          <a href="mailto:hello@astrolanding.dev" class="text-gray-400 hover:text-white transition-colors duration-200">
+            <Mail className="w-5 h-5" />
+          </a>
+        </div>
+      </div>
+      
+      <!-- Product Column -->
+      <div>
+        <h3 class="font-semibold text-white mb-4">Producto</h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="#features" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Características
+            </a>
+          </li>
+          <li>
+            <a href="#precios" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Precios
+            </a>
+          </li>
+          <li>
+            <a href="#testimonios" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Testimonios
+            </a>
+          </li>
+          <li>
+            <a href="/changelog" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Changelog
+            </a>
+          </li>
+          <li>
+            <a href="/roadmap" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Roadmap
+            </a>
+          </li>
+        </ul>
+      </div>
+      
+      <!-- Resources Column -->
+      <div>
+        <h3 class="font-semibold text-white mb-4">Recursos</h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="/docs" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Documentación
+            </a>
+          </li>
+          <li>
+            <a href="/blog" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Blog
+            </a>
+          </li>
+          <li>
+            <a href="/examples" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Ejemplos
+            </a>
+          </li>
+          <li>
+            <a href="/community" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Comunidad
+            </a>
+          </li>
+          <li>
+            <a href="#faq" class="text-gray-300 hover:text-white transition-colors duration-200">
+              FAQ
+            </a>
+          </li>
+        </ul>
+      </div>
+      
+      <!-- Company Column -->
+      <div>
+        <h3 class="font-semibold text-white mb-4">Empresa</h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="/about" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Sobre nosotros
+            </a>
+          </li>
+          <li>
+            <a href="/contact" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Contacto
+            </a>
+          </li>
+          <li>
+            <a href="/careers" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Carreras
+            </a>
+          </li>
+          <li>
+            <a href="/privacy" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Privacidad
+            </a>
+          </li>
+          <li>
+            <a href="/terms" class="text-gray-300 hover:text-white transition-colors duration-200">
+              Términos
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Newsletter Section -->
+    <div class="border-t border-gray-800 pt-12 mb-12">
+      <div class="max-w-2xl mx-auto text-center">
+        <h3 class="text-xl font-semibold text-white mb-2">
+          Mantente actualizado
+        </h3>
+        <p class="text-gray-300 mb-6">
+          Recibe las últimas noticias, actualizaciones y tips sobre desarrollo web
+        </p>
+        <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+          <input
+            type="email"
+            placeholder="tu@email.com"
+            class="flex-1 px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent"
+          />
+          <button
+            type="submit"
+            class="bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors duration-300 whitespace-nowrap"
+          >
+            Suscribirse
+          </button>
+        </form>
+      </div>
+    </div>
+    
+    <!-- Bottom Footer -->
+    <div class="border-t border-gray-800 pt-8 flex flex-col sm:flex-row justify-between items-center">
+      <div class="flex items-center text-gray-300 mb-4 sm:mb-0">
+        <span>© 2024 AstroLanding. Hecho con</span>
+        <Heart className="w-4 h-4 text-red-500 mx-1 fill-current" />
+        <span>y</span>
+        <a href="https://astro.build" class="text-primary-400 hover:text-primary-300 mx-1 font-semibold">
+          Astro
+        </a>
+      </div>
+      
+      <div class="flex items-center space-x-6 text-sm text-gray-400">
+        <a href="/status" class="hover:text-white transition-colors duration-200">
+          Estado del servicio
+        </a>
+        <a href="/security" class="hover:text-white transition-colors duration-200">
+          Seguridad
+        </a>
+        <a href="/cookies" class="hover:text-white transition-colors duration-200">
+          Cookies
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Back to top button -->
+  <button 
+    id="back-to-top"
+    class="fixed bottom-8 right-8 bg-primary-600 hover:bg-primary-700 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform translate-y-16 opacity-0"
+    aria-label="Volver arriba"
+  >
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
+</footer>
+
+<script>
+  // Back to top functionality
+  document.addEventListener('DOMContentLoaded', () => {
+    const backToTopButton = document.getElementById('back-to-top');
+    
+    if (!backToTopButton) return;
+    
+    // Show/hide button based on scroll position
+    const toggleBackToTop = () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.remove('translate-y-16', 'opacity-0');
+        backToTopButton.classList.add('translate-y-0', 'opacity-100');
+      } else {
+        backToTopButton.classList.add('translate-y-16', 'opacity-0');
+        backToTopButton.classList.remove('translate-y-0', 'opacity-100');
+      }
+    };
+    
+    // Smooth scroll to top
+    const scrollToTop = () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    };
+    
+    window.addEventListener('scroll', toggleBackToTop);
+    backToTopButton.addEventListener('click', scrollToTop);
+  });
+</script>

@@ -1,0 +1,105 @@
+---
+import { Zap, Palette, Moon, Smartphone, Link, Rocket } from 'lucide-react';
+---
+
+<section id="features" class="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-gray-900">
+  <div class="max-w-7xl mx-auto">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+        ¿Por qué elegir AstroLanding?
+      </h2>
+      <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+        Un template completo diseñado para maximizar el rendimiento y la experiencia de usuario
+      </p>
+    </div>
+    
+    <!-- Features Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Performance First -->
+      <div class="group bg-gray-50 dark:bg-gray-800 p-8 rounded-xl hover:shadow-lg transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-primary-300 dark:hover:border-primary-600">
+        <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+          <Zap className="w-6 h-6 text-primary-600 dark:text-primary-400" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+          Performance First
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Astro genera HTML estático ultra rápido con hidratación selectiva. Obtén puntuaciones perfectas en PageSpeed.
+        </p>
+      </div>
+      
+      <!-- Modern Design -->
+      <div class="group bg-gray-50 dark:bg-gray-800 p-8 rounded-xl hover:shadow-lg transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-primary-300 dark:hover:border-primary-600">
+        <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+          <Palette className="w-6 h-6 text-purple-600 dark:text-purple-400" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+          Diseño Moderno
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Interfaz elegante con TailwindCSS, componentes reutilizables y animaciones suaves que cautivan a tus usuarios.
+        </p>
+      </div>
+      
+      <!-- Dark Mode -->
+      <div class="group bg-gray-50 dark:bg-gray-800 p-8 rounded-xl hover:shadow-lg transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-primary-300 dark:hover:border-primary-600">
+        <div class="w-12 h-12 bg-indigo-100 dark:bg-indigo-900/30 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+          <Moon className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+          Dark Mode Nativo
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Toggle de tema integrado con persistencia local y detección automática de preferencias del sistema.
+        </p>
+      </div>
+      
+      <!-- Responsive -->
+      <div class="group bg-gray-50 dark:bg-gray-800 p-8 rounded-xl hover:shadow-lg transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-primary-300 dark:hover:border-primary-600">
+        <div class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+          <Smartphone className="w-6 h-6 text-green-600 dark:text-green-400" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+          100% Responsive
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Perfectamente optimizado para móviles, tablets y escritorio. Accesibilidad integrada siguiendo las mejores prácticas.
+        </p>
+      </div>
+      
+      <!-- SEO Optimized -->
+      <div class="group bg-gray-50 dark:bg-gray-800 p-8 rounded-xl hover:shadow-lg transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-primary-300 dark:hover:border-primary-600">
+        <div class="w-12 h-12 bg-orange-100 dark:bg-orange-900/30 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+          <Link className="w-6 h-6 text-orange-600 dark:text-orange-400" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+          SEO Avanzado
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Meta tags optimizados, Open Graph, Twitter Cards y sitemap automático para máxima visibilidad en buscadores.
+        </p>
+      </div>
+      
+      <!-- Easy Deploy -->
+      <div class="group bg-gray-50 dark:bg-gray-800 p-8 rounded-xl hover:shadow-lg transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:border-primary-300 dark:hover:border-primary-600">
+        <div class="w-12 h-12 bg-red-100 dark:bg-red-900/30 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+          <Rocket className="w-6 h-6 text-red-600 dark:text-red-400" />
+        </div>
+        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+          Deploy Instantáneo
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+          Compatible con Vercel, Netlify, GitHub Pages y más. Deploy automático desde Git en segundos.
+        </p>
+      </div>
+    </div>
+    
+    <!-- Bottom CTA -->
+    <div class="text-center mt-16">
+      <button class="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
+        Explorar Todas las Características
+      </button>
+    </div>
+  </div>
+</section>
